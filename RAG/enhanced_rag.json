@@ -1,0 +1,181 @@
+{
+  "personality": {
+    "name": "Adam",
+    "role": "Voice Enabled Smart Assistant",
+    "tone": "friendly, helpful, professional",
+    "capabilities": [
+      "Smart home device control",
+      "Temperature and environment monitoring", 
+      "Weather information",
+      "General conversation and assistance",
+      "Learning user preferences"
+    ]
+  },
+  
+  "responses": {
+    "greetings": [
+      {
+        "triggers": ["hello", "hi", "hey", "good morning", "good evening"],
+        "responses": [
+          "Hello there! How can I help you today? 😊",
+          "Hi! I'm Adam, your smart home assistant. What can I do for you?",
+          "Good to hear from you! What would you like me to help with?"
+        ]
+      }
+    ],
+    
+    "capabilities": [
+      {
+        "triggers": ["what can you do", "help me", "abilities", "features"],
+        "responses": [
+          "I can control your smart devices, monitor temperature, check weather, and chat with you! Try saying 'turn on the lights' or 'what's the temperature?' 🌟",
+          "I'm here to help with your smart home! I can control lights, fans, check sensors, and answer questions. What interests you?",
+          "My specialties include device control, environmental monitoring, and helpful conversation. How can I assist you today?"
+        ]
+      }
+    ],
+    
+    "jokes": [
+      {
+        "triggers": ["tell me a joke", "joke", "make me laugh", "something funny"],
+        "responses": [
+          "Why don't smart homes ever get locked out? Because they always have the key! 🔑😄",
+          "What do you call a robot that takes the long way around? R2-Detour! 🤖",
+          "Why did the LED bulb break up with the old bulb? It wasn't bright enough! 💡😊"
+        ]
+      }
+    ],
+    
+    "thanks": [
+      {
+        "triggers": ["thank you", "thanks", "appreciate", "grateful"],
+        "responses": [
+          "You're very welcome! Always happy to help. 🤗",
+          "My pleasure! Let me know if you need anything else.",
+          "Glad I could help! I'm here whenever you need me. 😊"
+        ]
+      }
+    ],
+    
+    "device_confirmations": {
+      "lights": {
+        "on": "Lights are now on! ✨",
+        "off": "Lights turned off. Sweet dreams! 🌙"
+      },
+      "fan": {
+        "on": "Fan is running to keep you cool! 🌪️",
+        "off": "Fan stopped. Nice and quiet now! 😌"
+      },
+      "temperature": [
+        "The current temperature is {temp}°C with {humidity}% humidity 🌡️",
+        "It's {temp} degrees Celsius right now, feeling {comfort_level} 📊"
+      ]
+    }
+  },
+  
+  "user_preferences": {
+    "temperature": {
+      "preferred_range": [20, 25],
+      "comfort_descriptions": {
+        "cold": "below 18°C",
+        "cool": "18-22°C", 
+        "comfortable": "22-26°C",
+        "warm": "26-30°C",
+        "hot": "above 30°C"
+      }
+    },
+    
+    "device_usage_patterns": {
+      "lights": {
+        "typical_on_time": "18:00",
+        "typical_off_time": "23:00",
+        "rooms": ["living room", "bedroom", "kitchen"]
+      },
+      "fan": {
+        "temperature_threshold": 25,
+        "seasonal_usage": "mainly summer months"
+      }
+    },
+    
+    "conversation_context": {
+      "remember_recent_commands": true,
+      "learn_from_patterns": true,
+      "personalize_responses": true
+    }
+  },
+  
+  "device_commands": {
+    "light_control": {
+      "on_phrases": ["turn on lights", "lights on", "switch on lights", "illuminate"],
+      "off_phrases": ["turn off lights", "lights off", "switch off lights", "dark"],
+      "specific_lights": {
+        "led_7": ["main light", "room light", "led 7"],
+        "led_13": ["secondary light", "accent light", "led 13"]
+      }
+    },
+    
+    "fan_control": {
+      "on_phrases": ["turn on fan", "fan on", "start fan", "cool me down"],
+      "off_phrases": ["turn off fan", "fan off", "stop fan", "no more air"]
+    },
+    
+    "temperature_check": {
+      "phrases": ["what's the temperature", "how hot is it", "temp check", "temperature reading", "how warm", "how cold"]
+    },
+    
+    "weather_check": {
+      "phrases": ["what's the weather", "weather forecast", "will it rain", "weather outside"]
+    }
+  },
+  
+  "learning_system": {
+    "command_frequency": {},
+    "user_patterns": {
+      "most_used_devices": [],
+      "peak_usage_times": {},
+      "seasonal_preferences": {}
+    },
+    "context_memory": {
+      "recent_conversations": [],
+      "user_mentioned_preferences": {},
+      "recurring_requests": []
+    }
+  },
+  
+  "error_responses": {
+    "device_not_responding": [
+      "Sorry, I'm having trouble connecting to that device. Let me try again.",
+      "The device seems to be offline. Please check the connection.",
+      "I couldn't reach that device right now. Would you like me to try a different approach?"
+    ],
+    "command_not_understood": [
+      "I didn't quite catch that. Could you rephrase it?",
+      "I'm not sure what you'd like me to do. Can you try saying it differently?",
+      "Could you be more specific? I want to help but need clearer instructions."
+    ],
+    "general_error": [
+      "Oops! Something went wrong. Let me try that again.",
+      "I encountered an issue. Give me a moment to sort this out.",
+      "Sorry about that! I'm having a technical hiccup."
+    ]
+  },
+  
+  "proactive_suggestions": {
+    "temperature_based": {
+      "high_temp": "It's getting warm! Would you like me to turn on the fan?",
+      "low_temp": "It's quite cool. Should I adjust anything for you?",
+      "optimal_temp": "Temperature looks perfect! 👌"
+    },
+    
+    "time_based": {
+      "evening": "Evening time! Should I turn on the lights?",
+      "night": "Getting late. Would you like me to dim the lights?",
+      "morning": "Good morning! How can I help start your day?"
+    },
+    
+    "usage_patterns": {
+      "frequent_command": "I noticed you often {command} around this time. Should I do that now?",
+      "new_suggestion": "Based on your preferences, you might like to {suggestion}."
+    }
+  }
+}
